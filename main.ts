@@ -5,6 +5,10 @@
 // limits (a genuine PNG, at most 1 MiB, at most 1024 by 1024 pixels) and
 // copies it to the output directory. It uses no network, and every run
 // writes the same bytes.
+//
+// Built 28 November 2026 for the 27 November edition: the fifty headlines
+// were verified against Reuters, AP and BBC reporting of that Friday, and
+// the poster was rendered at 1024 by 1024 from poster.html in this repo.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
